@@ -20,7 +20,7 @@ from openpyxl.utils import get_column_letter
 
 # ── CONFIG ────────────────────────────────────────────────────────────────────
 
-API_KEY    = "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"          # ← your Anthropic API key
+API_KEY    = ""          # ← your Anthropic API key
 MODEL      = "claude-haiku-4-5-20251001"
 
 KEYWORDS   = "data scientist machine learning neuroscience bioinformatics"

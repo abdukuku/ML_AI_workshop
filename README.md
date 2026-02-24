@@ -1,8 +1,8 @@
 # ML/AI Workshop
 
-A collection of machine learning and artificial intelligence projects, notebooks, and applications covering various domains and techniques. I am tryiiin
+A collection of machine learning and artificial intelligence projects, notebooks, and applications covering various domains and techniques. I am trying to make this repository more organized and useful.
 
-## 📋 Overview
+## Overview
 
 This repository contains hands-on implementations and experiments across multiple AI/ML domains, including:
 - Deep Learning (CNNs, Autoencoders, MLPs)
